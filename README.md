@@ -16,9 +16,9 @@ I'm a research assistant at the SE@SFU Lab working on the analysis of testabilit
 
 **🐱 My GitHub Data** 
 
-> 📦 220.9 kB Used in GitHub's Storage 
+> 📦 221.1 kB Used in GitHub's Storage 
  > 
-> 🏆 454 Contributions in the Year 2026
+> 🏆 455 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -30,20 +30,20 @@ I'm a research assistant at the SE@SFU Lab working on the analysis of testabilit
 
 ```text
 🌞 Morning                514 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-🌆 Daytime                2587 commits        ██████████████░░░░░░░░░░░   57.84 % 
+🌆 Daytime                2588 commits        ██████████████░░░░░░░░░░░   57.85 % 
 🌃 Evening                1296 commits        ███████░░░░░░░░░░░░░░░░░░   28.97 % 
 🌙 Night                  76 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   380 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
-Tuesday                  412 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.21 % 
+Monday                   380 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.49 % 
+Tuesday                  413 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
 Wednesday                702 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-Thursday                 1587 commits        █████████░░░░░░░░░░░░░░░░   35.48 % 
-Friday                   346 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
+Thursday                 1587 commits        █████████░░░░░░░░░░░░░░░░   35.47 % 
+Friday                   346 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
 Saturday                 437 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
-Sunday                   609 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
+Sunday                   609 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
 ```
 
 
@@ -53,36 +53,36 @@ Sunday                   609 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Vancouver
 
 💬 Programming Languages: 
-Other                    5 hrs 44 mins       ██████████████████████░░░   88.86 % 
-TeX                      43 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
+Other                    5 hrs 8 mins        ██████████████████████░░░   87.72 % 
+TeX                      43 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
 
 🔥 Editors: 
-Neovim                   5 hrs 20 mins       █████████████████████░░░░   82.59 % 
-Antigravity              1 hr 7 mins         ████░░░░░░░░░░░░░░░░░░░░░   17.41 % 
+Neovim                   4 hrs 44 mins       ████████████████████░░░░░   80.79 % 
+Antigravity              1 hr 7 mins         █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
 
 🐱‍💻 Projects: 
-ltx                      3 hrs 12 mins       ████████████░░░░░░░░░░░░░   49.67 % 
-brandont                 2 hrs 16 mins       █████████░░░░░░░░░░░░░░░░   35.27 % 
-gfos                     45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-fatfetch                 11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
-config                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
+ltx                      3 hrs               █████████████░░░░░░░░░░░░   51.20 % 
+brandont                 1 hr 53 mins        ████████░░░░░░░░░░░░░░░░░   32.19 % 
+gfos                     45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
+fatfetch                 11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.18 % 
+config                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
 
 💻 Operating System: 
-Linux                    6 hrs 27 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs 51 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 22 mins (98.67%)
+⏱ AI Coding Time: 5 hrs 46 mins (98.54%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 371,625 Input Tokens, 49,387 Output Tokens
+🔤 366,682 Input Tokens, 47,055 Output Tokens
 
-💵 $1.86 Estimated AI Cost This Week
+💵 $1.81 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 58 AI Prompts
+🧠 20 AI Sessions, 54 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Neovim                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -111,7 +111,7 @@ Jupyter Notebook         2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BrandonKenjii/BrandonKenjii/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 23:28:10 UTC
+ Last Updated on 23/12/2026 23:22:52 UTC
 <!--END_SECTION:waka-->
 
 <!--

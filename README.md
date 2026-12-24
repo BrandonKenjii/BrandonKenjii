@@ -53,43 +53,42 @@ Sunday                   609 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Vancouver
 
 💬 Programming Languages: 
-Other                    5 hrs 8 mins        ██████████████████████░░░   87.72 % 
-TeX                      43 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
+Other                    4 hrs 17 mins       █████████████████████░░░░   85.61 % 
+TeX                      43 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
 
 🔥 Editors: 
-Neovim                   4 hrs 44 mins       ████████████████████░░░░░   80.79 % 
-Antigravity              1 hr 7 mins         █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
+Neovim                   3 hrs 52 mins       ███████████████████░░░░░░   77.50 % 
+Antigravity              1 hr 7 mins         ██████░░░░░░░░░░░░░░░░░░░   22.50 % 
 
 🐱‍💻 Projects: 
-ltx                      3 hrs               █████████████░░░░░░░░░░░░   51.20 % 
-brandont                 1 hr 53 mins        ████████░░░░░░░░░░░░░░░░░   32.19 % 
-gfos                     45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
-fatfetch                 11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.18 % 
-config                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+ltx                      2 hrs 35 mins       █████████████░░░░░░░░░░░░   51.83 % 
+brandont                 1 hr 37 mins        ████████░░░░░░░░░░░░░░░░░   32.44 % 
+gfos                     45 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
+config                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 
 💻 Operating System: 
-Linux                    5 hrs 51 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs               █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 46 mins (98.54%)
+⏱ AI Coding Time: 4 hrs 55 mins (98.28%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 366,682 Input Tokens, 47,055 Output Tokens
+🔤 344,370 Input Tokens, 42,711 Output Tokens
 
-💵 $1.81 Estimated AI Cost This Week
+💵 $1.67 Estimated AI Cost This Week
 
-🧠 20 AI Sessions, 54 AI Prompts
+🧠 12 AI Sessions, 39 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Neovim                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 74 characters per prompt
+📝 Concise Prompter — average 81 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
@@ -111,7 +110,7 @@ Jupyter Notebook         2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BrandonKenjii/BrandonKenjii/main/assets/bar_graph.png)
 
 
- Last Updated on 23/12/2026 23:22:52 UTC
+ Last Updated on 24/12/2026 23:11:06 UTC
 <!--END_SECTION:waka-->
 
 <!--

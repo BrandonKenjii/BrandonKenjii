@@ -18,7 +18,7 @@ I'm a research assistant at the SE@SFU Lab working on the analysis of testabilit
 
 > 📦 221.1 kB Used in GitHub's Storage 
  > 
-> 🏆 455 Contributions in the Year 2026
+> 🏆 456 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -30,8 +30,8 @@ I'm a research assistant at the SE@SFU Lab working on the analysis of testabilit
 
 ```text
 🌞 Morning                514 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-🌆 Daytime                2588 commits        ██████████████░░░░░░░░░░░   57.85 % 
-🌃 Evening                1296 commits        ███████░░░░░░░░░░░░░░░░░░   28.97 % 
+🌆 Daytime                2589 commits        ██████████████░░░░░░░░░░░   57.85 % 
+🌃 Evening                1296 commits        ███████░░░░░░░░░░░░░░░░░░   28.96 % 
 🌙 Night                  76 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
 ```
 📅 **I'm Most Productive on Thursday** 
@@ -40,7 +40,7 @@ I'm a research assistant at the SE@SFU Lab working on the analysis of testabilit
 Monday                   380 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.49 % 
 Tuesday                  413 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
 Wednesday                702 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-Thursday                 1587 commits        █████████░░░░░░░░░░░░░░░░   35.47 % 
+Thursday                 1588 commits        █████████░░░░░░░░░░░░░░░░   35.49 % 
 Friday                   346 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
 Saturday                 437 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
 Sunday                   609 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
@@ -53,42 +53,41 @@ Sunday                   609 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Vancouver
 
 💬 Programming Languages: 
-Other                    4 hrs 17 mins       █████████████████████░░░░   85.61 % 
-TeX                      43 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
+Other                    3 hrs 31 mins       █████████████████████░░░░   83.03 % 
+TeX                      43 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
 
 🔥 Editors: 
-Neovim                   3 hrs 52 mins       ███████████████████░░░░░░   77.50 % 
-Antigravity              1 hr 7 mins         ██████░░░░░░░░░░░░░░░░░░░   22.50 % 
+Neovim                   3 hrs 7 mins        ██████████████████░░░░░░░   73.47 % 
+Antigravity              1 hr 7 mins         ███████░░░░░░░░░░░░░░░░░░   26.53 % 
 
 🐱‍💻 Projects: 
-ltx                      2 hrs 35 mins       █████████████░░░░░░░░░░░░   51.83 % 
-brandont                 1 hr 37 mins        ████████░░░░░░░░░░░░░░░░░   32.44 % 
-gfos                     45 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
-config                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+ltx                      2 hrs 35 mins       ███████████████░░░░░░░░░░   61.11 % 
+brandont                 1 hr 37 mins        ██████████░░░░░░░░░░░░░░░   38.25 % 
+config                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
 
 💻 Operating System: 
-Linux                    5 hrs               █████████████████████████   100.00 % 
+Linux                    4 hrs 14 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 55 mins (98.28%)
+⏱ AI Coding Time: 4 hrs 9 mins (97.98%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 344,370 Input Tokens, 42,711 Output Tokens
+🔤 340,073 Input Tokens, 41,747 Output Tokens
 
-💵 $1.67 Estimated AI Cost This Week
+💵 $1.65 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 39 AI Prompts
+🧠 11 AI Sessions, 29 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Neovim                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 81 characters per prompt
+📝 Concise Prompter — average 82 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
@@ -110,7 +109,7 @@ Jupyter Notebook         2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BrandonKenjii/BrandonKenjii/main/assets/bar_graph.png)
 
 
- Last Updated on 24/12/2026 23:11:06 UTC
+ Last Updated on 25/12/2026 23:08:57 UTC
 <!--END_SECTION:waka-->
 
 <!--

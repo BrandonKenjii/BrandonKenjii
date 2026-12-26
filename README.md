@@ -53,41 +53,39 @@ Sunday                   609 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Vancouver
 
 💬 Programming Languages: 
-Other                    3 hrs 31 mins       █████████████████████░░░░   83.03 % 
-TeX                      43 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
+Other                    1 hr 7 mins         ██████████████████░░░░░░░   73.05 % 
+TeX                      24 mins             ███████░░░░░░░░░░░░░░░░░░   26.95 % 
 
 🔥 Editors: 
-Neovim                   3 hrs 7 mins        ██████████████████░░░░░░░   73.47 % 
-Antigravity              1 hr 7 mins         ███████░░░░░░░░░░░░░░░░░░   26.53 % 
+Antigravity              59 mins             ████████████████░░░░░░░░░   64.55 % 
+Neovim                   32 mins             █████████░░░░░░░░░░░░░░░░   35.45 % 
 
 🐱‍💻 Projects: 
-ltx                      2 hrs 35 mins       ███████████████░░░░░░░░░░   61.11 % 
-brandont                 1 hr 37 mins        ██████████░░░░░░░░░░░░░░░   38.25 % 
-config                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+ltx                      57 mins             ████████████████░░░░░░░░░   62.01 % 
+brandont                 35 mins             █████████░░░░░░░░░░░░░░░░   37.99 % 
 
 💻 Operating System: 
-Linux                    4 hrs 14 mins       █████████████████████████   100.00 % 
+Linux                    1 hr 32 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 9 mins (97.98%)
+⏱ AI Coding Time: 1 hr 27 mins (94.42%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 340,073 Input Tokens, 41,747 Output Tokens
+🔤 322,851 Input Tokens, 32,719 Output Tokens
 
-💵 $1.65 Estimated AI Cost This Week
+💵 $1.46 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 29 AI Prompts
+🧠 4 AI Sessions, 11 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Neovim                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 82 characters per prompt
+📝 Concise Prompter — average 114 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
@@ -109,7 +107,7 @@ Jupyter Notebook         2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BrandonKenjii/BrandonKenjii/main/assets/bar_graph.png)
 
 
- Last Updated on 25/12/2026 23:08:57 UTC
+ Last Updated on 26/12/2026 22:14:22 UTC
 <!--END_SECTION:waka-->
 
 <!--

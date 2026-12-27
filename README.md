@@ -8,7 +8,7 @@
 I'm a research assistant at the SE@SFU Lab working on the analysis of testability metrics, how they can be used to improve LLM-generated unit tests, and how closely human-written tests mirror LLM-generated tests. I'm also currently working on developing AI-based solutions for Short Tandem Repeat analysis in long-read genetic sequences alongside a genetics research team at UBC.
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-511%20hrs%2036%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-512%20hrs%2016%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-371%20hrs%2031%20mins-blue?style=flat)
 
@@ -16,9 +16,9 @@ I'm a research assistant at the SE@SFU Lab working on the analysis of testabilit
 
 **🐱 My GitHub Data** 
 
-> 📦 221.1 kB Used in GitHub's Storage 
+> 📦 221.2 kB Used in GitHub's Storage 
  > 
-> 🏆 456 Contributions in the Year 2026
+> 🏆 460 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -29,21 +29,21 @@ I'm a research assistant at the SE@SFU Lab working on the analysis of testabilit
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                514 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-🌆 Daytime                2589 commits        ██████████████░░░░░░░░░░░   57.85 % 
-🌃 Evening                1296 commits        ███████░░░░░░░░░░░░░░░░░░   28.96 % 
+🌞 Morning                516 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
+🌆 Daytime                2591 commits        ██████████████░░░░░░░░░░░   57.83 % 
+🌃 Evening                1297 commits        ███████░░░░░░░░░░░░░░░░░░   28.95 % 
 🌙 Night                  76 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   01.70 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   380 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.49 % 
-Tuesday                  413 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
-Wednesday                702 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-Thursday                 1588 commits        █████████░░░░░░░░░░░░░░░░   35.49 % 
-Friday                   346 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.73 % 
-Saturday                 437 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.77 % 
-Sunday                   609 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
+Monday                   380 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 % 
+Tuesday                  414 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
+Wednesday                702 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.67 % 
+Thursday                 1588 commits        █████████░░░░░░░░░░░░░░░░   35.45 % 
+Friday                   346 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
+Saturday                 438 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
+Sunday                   612 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.66 % 
 ```
 
 
@@ -53,41 +53,43 @@ Sunday                   609 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Vancouver
 
 💬 Programming Languages: 
-Other                    1 hr 7 mins         ██████████████████░░░░░░░   73.05 % 
-TeX                      24 mins             ███████░░░░░░░░░░░░░░░░░░   26.95 % 
+Other                    40 mins             ██████████░░░░░░░░░░░░░░░   38.70 % 
+TeX                      37 mins             █████████░░░░░░░░░░░░░░░░   35.97 % 
+Text                     26 mins             ██████░░░░░░░░░░░░░░░░░░░   25.33 % 
 
 🔥 Editors: 
-Antigravity              59 mins             ████████████████░░░░░░░░░   64.55 % 
-Neovim                   32 mins             █████████░░░░░░░░░░░░░░░░   35.45 % 
+Antigravity              59 mins             ██████████████░░░░░░░░░░░   56.45 % 
+Neovim                   45 mins             ███████████░░░░░░░░░░░░░░   43.55 % 
 
 🐱‍💻 Projects: 
-ltx                      57 mins             ████████████████░░░░░░░░░   62.01 % 
-brandont                 35 mins             █████████░░░░░░░░░░░░░░░░   37.99 % 
+Unknown Project          39 mins             █████████░░░░░░░░░░░░░░░░   37.74 % 
+brandont                 35 mins             ████████░░░░░░░░░░░░░░░░░   33.22 % 
+ltx                      30 mins             ███████░░░░░░░░░░░░░░░░░░   29.04 % 
 
 💻 Operating System: 
-Linux                    1 hr 32 mins        █████████████████████████   100.00 % 
+Linux                    1 hr 45 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 27 mins (94.42%)
+⏱ AI Coding Time: 1 hr (57.39%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 0 lines written by AI, 76 lines written by hand (0.0% AI-written)
 
 🔤 322,851 Input Tokens, 32,719 Output Tokens
 
 💵 $1.46 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 11 AI Prompts
+🧠 3 AI Sessions, 9 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 114 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 130 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -107,7 +109,7 @@ Jupyter Notebook         2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BrandonKenjii/BrandonKenjii/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 22:14:22 UTC
+ Last Updated on 27/12/2026 22:35:28 UTC
 <!--END_SECTION:waka-->
 
 <!--

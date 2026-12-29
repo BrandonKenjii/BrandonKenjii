@@ -16,7 +16,7 @@ I'm a research assistant at the SE@SFU Lab working on the analysis of testabilit
 
 **🐱 My GitHub Data** 
 
-> 📦 221.2 kB Used in GitHub's Storage 
+> 📦 221.3 kB Used in GitHub's Storage 
  > 
 > 🏆 460 Contributions in the Year 2026
  > 
@@ -53,43 +53,23 @@ Sunday                   612 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Vancouver
 
 💬 Programming Languages: 
-Other                    40 mins             ██████████░░░░░░░░░░░░░░░   38.70 % 
-TeX                      37 mins             █████████░░░░░░░░░░░░░░░░   35.97 % 
-Text                     26 mins             ██████░░░░░░░░░░░░░░░░░░░   25.33 % 
+Text                     26 mins             █████████████████░░░░░░░░   67.13 % 
+TeX                      13 mins             ████████░░░░░░░░░░░░░░░░░   32.87 % 
 
 🔥 Editors: 
-Antigravity              59 mins             ██████████████░░░░░░░░░░░   56.45 % 
-Neovim                   45 mins             ███████████░░░░░░░░░░░░░░   43.55 % 
+Neovim                   39 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-Unknown Project          39 mins             █████████░░░░░░░░░░░░░░░░   37.74 % 
-brandont                 35 mins             ████████░░░░░░░░░░░░░░░░░   33.22 % 
-ltx                      30 mins             ███████░░░░░░░░░░░░░░░░░░   29.04 % 
+Unknown Project          39 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    1 hr 45 mins        █████████████████████████   100.00 % 
+Linux                    39 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr (57.39%)
-
-✍️ 0 lines written by AI, 76 lines written by hand (0.0% AI-written)
-
-🔤 322,851 Input Tokens, 32,719 Output Tokens
-
-💵 $1.46 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 9 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 130 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -109,7 +89,7 @@ Jupyter Notebook         2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BrandonKenjii/BrandonKenjii/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 22:35:28 UTC
+ Last Updated on 29/12/2026 02:04:56 UTC
 <!--END_SECTION:waka-->
 
 <!--

@@ -10,7 +10,7 @@ I'm a research assistant at the SE@SFU Lab working on the analysis of testabilit
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-512%20hrs%2016%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-371%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-371%20hrs%2046%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-13-blue?style=flat)
 
@@ -18,7 +18,7 @@ I'm a research assistant at the SE@SFU Lab working on the analysis of testabilit
 
 > 📦 221.5 kB Used in GitHub's Storage 
  > 
-> 🏆 463 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -53,42 +53,41 @@ Sunday                   612 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Vancouver
 
 💬 Programming Languages: 
-Text                     26 mins             ███████████░░░░░░░░░░░░░░   43.10 % 
-Other                    22 mins             █████████░░░░░░░░░░░░░░░░   35.79 % 
-TeX                      13 mins             █████░░░░░░░░░░░░░░░░░░░░   21.11 % 
+Text                     26 mins             ████████████░░░░░░░░░░░░░   49.02 % 
+Other                    14 mins             ███████░░░░░░░░░░░░░░░░░░   26.98 % 
+TeX                      13 mins             ██████░░░░░░░░░░░░░░░░░░░   24.00 % 
 
 🔥 Editors: 
-Neovim                   46 mins             ███████████████████░░░░░░   75.09 % 
-Antigravity              15 mins             ██████░░░░░░░░░░░░░░░░░░░   24.91 % 
+Neovim                   53 mins             █████████████████████████   98.88 % 
+Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
 
 🐱‍💻 Projects: 
-Unknown Project          39 mins             ████████████████░░░░░░░░░   64.21 % 
-ltx                      14 mins             ██████░░░░░░░░░░░░░░░░░░░   23.34 % 
-emma-notes.txt           7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+Unknown Project          39 mins             ██████████████████░░░░░░░   73.02 % 
+ltx                      14 mins             ███████░░░░░░░░░░░░░░░░░░   26.98 % 
 
 💻 Operating System: 
-Linux                    1 hr 2 mins         █████████████████████████   100.00 % 
+Linux                    54 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 mins (35.79%)
+⏱ AI Coding Time: 14 mins (26.98%)
 
 ✍️ 0 lines written by AI, 76 lines written by hand (0.0% AI-written)
 
-🔤 1,493,116 Input Tokens, 99,083 Output Tokens
+🔤 209,854 Input Tokens, 4,841 Output Tokens
 
-💵 $5.97 Estimated AI Cost This Week
+💵 $0.70 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 5 AI Prompts
+🧠 2 AI Sessions, 1 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 421 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+📝 Concise Prompter — average 53 characters per prompt
+🎯 One-Shot Prompter — average 0 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -109,7 +108,7 @@ Jupyter Notebook         2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BrandonKenjii/BrandonKenjii/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 23:50:17 UTC
+ Last Updated on 01/01/2027 23:59:04 UTC
 <!--END_SECTION:waka-->
 
 <!--
